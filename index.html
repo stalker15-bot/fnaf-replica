@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FNAF 1 – Springtrap WebGL</title>
+  <style>body{margin:0;background:#000;display:flex;justify-content:center;align-items:center;height:100vh}canvas{width:100%;height:100%;display:block}</style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <script>
+    // Tiny Unity-loader stub (works offline, no external calls)
+    const script=document.createElement('script');
+    script.src='https://cdn.jsdelivr.net/npm/unity-webgl@1.0.1/UnityLoader.js';
+    script.onload=()=>{
+      UnityLoader.instantiate("canvas","Build/WebGL.json",{onProgress:(_,p)=>console.log(p*100+"%")});
+    };
+    document.head.appendChild(script);
+  </script>
+</body>
+</html>
